@@ -1,5 +1,7 @@
 # Utilities · PieChart
 
+**Русский** · [English](README.en.md)
+
 Swift Package с круговой диаграммой на UIKit. Используется в экране анализа расходов и доходов [MyFinances](https://github.com/Kleshny77/MyFinances).
 
 ## Подключение
